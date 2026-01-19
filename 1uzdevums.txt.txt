@@ -1,0 +1,16 @@
+1. Pieci JavaScript notikumi:
+   - click: Notiek, kad lietotājs noklikšķina uz elementa (pogas, saites).
+   - input: Notiek katru reizi, kad mainās ievades lauka saturs (rakstot tekstu).
+   - mouseover: Notiek, kad peles kursors tiek uzbīdīts virs elementa.
+   - mouseout: Notiek, kad peles kursors tiek noņemts no elementa.
+   - load: Notiek, kad lapa vai attēls ir pilnībā ielādējies.
+
+2. Skaidrojums:
+   - click izmanto, lai apstiprinātu darbības (iesniegt formu, atvērt izvēlni).
+   - input izmanto reāllaika pārbaudei (piemēram, vai parole ir pietiekami gara).
+   - mouseover/mouseout izmanto vizuāliem efektiem (izcelt pogu).
+   - load izmanto, lai sāktu skriptu tikai tad, kad viss saturs ir gatavs.
+
+3. Manā projektā izmantotie notikumi:
+   - click (pogas nospiešanai)
+   - input (teksta ievadei un pārbaudei)

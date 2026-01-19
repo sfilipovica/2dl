@@ -1,0 +1,9 @@
+1. Kurus notikumus Tu izmantoji?
+   Es izmantoju "input" notikumu teksta ievades laukam un "click" notikumu pogai.
+
+2. Kāpēc tie ir piemēroti Tavam produktam?
+   - "input" ir piemērots, jo ļauj lietotājam redzēt tūlītēju atgriezenisko saiti, kamēr viņš raksta (piemēram, vārda pārbaude vai dinamiska sveiciena ģenerēšana).
+   - "click" ir standarta veids, kā lietotājs apzināti veic darbību, piemēram, maina lapas dizainu vai apstiprina izvēli.
+
+3. Kā šie notikumi uzlabo lietotāja pieredzi?
+   Tie padara lapu "dzīvu" un atsaucīgu. Lietotājam nav jāpārlādē lapa, lai redzētu izmaiņas. Tas rada sajūtu, ka sistēma uzreiz reaģē uz viņa darbībām, kas uzlabo lietojamību un piesaista uzmanību.
