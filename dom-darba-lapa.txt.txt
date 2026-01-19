@@ -1,0 +1,59 @@
+Darbs ar DOM elementiem un dinamiska satura veidošana
+
+Vārds, uzvārds: [Ieraksti savu vārdu]
+Datums: [Ieraksti šodienas datumu]
+
+1. uzdevums – DOM jēdziens (teorija)
+
+1.1. Kas ir DOM?
+DOM (Document Object Model) ir strukturēts HTML lapas modelis, ko izveido pārlūkprogramma. Tas ļauj JavaScript kodam piekļūt lapas elementiem un tos mainīt.
+
+1.2. Kāpēc DOM ir nepieciešams dinamiskos tīmekļa produktos?
+Lai varētu mainīt lapas saturu, stilu un reakciju uz lietotāja darbībām reāllaikā, nepārlādējot visu lapu no jauna.
+
+2. uzdevums – DOM elementu atlase
+
+2.1. Nosauc vismaz 3 DOM elementu atlases metodes:
+1. document.getElementById()
+2. document.querySelector()
+3. document.getElementsByClassName()
+
+2.2. Kuru atlases metodi Tu šodien izmantoji visbiežāk? Kāpēc?
+Es izmantoju "getElementById", jo HTML failā elementiem biju piešķīris unikālus ID, un šī metode ir visātrākā un precīzākā konkrēta elementa atrašanai.
+
+3. uzdevums – Esoša HTML elementa maiņa ar JavaScript
+
+// Koda fragments no mana projekta:
+const sveicienaTeksts = document.getElementById('sveiciens'); 
+// Mainām saturu
+sveicienaTeksts.textContent = 'Sveiki! Prieks tevi redzēt.'; 
+// Mainām stilu
+sveicienaTeksts.style.color = 'green';
+
+3.1. Apraksti, kas notiek lapā, kad šis kods tiek izpildīts:
+Lapā esošais teksts nomainās uz sveicienu, un tā krāsa mainās uz zaļu.
+
+4. uzdevums – Dinamiska HTML elementa izveide
+
+// Piemērs jauna elementa izveidei:
+// 1. Izveidojam jaunu paragrāfu
+const jaunsElements = document.createElement('p');
+jaunsElements.textContent = 'Šis ir jauns, dinamiski pievienots teksts.';
+
+// 2. Pievienojam to lapas beigās (body daļā)
+document.body.appendChild(jaunsElements);
+
+5. uzdevums – HTML elementa noņemšana
+
+// Iepriekš izveidotā elementa noņemšana:
+jaunsElements.remove();
+
+6. uzdevums – DOM nozīme dinamiskā produktā
+
+6.1. Raksturo DOM manipulāciju nozīmi dinamiskos tīmekļa produktos.
+DOM manipulācijas ļauj veidot interaktīvu pieredzi, piemēram, parādīt kļūdas paziņojumus uzreiz pēc nepareizas paroles ievades vai pievienot preces grozam, nepārlādējot lapu. Tas padara tīmekļa lietotnes ātrākas un lietotājam draudzīgākas, līdzīgi kā mobilajās lietotnēs.
+
+7. uzdevums – Refleksija
+
+Ko Tu šajā stundā iemācījies jaunu par JavaScript un DOM?
+Iemācījos, kā ar "getElementById" atrast elementu un kā ar "addEventListener" likt lapai reaģēt uz lietotāja rakstīšanu vai klikšķiem.
